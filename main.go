@@ -1,5 +1,9 @@
 package main
 
+import (
+	"HTTP_SERVER_IN_GO/chapter_1"
+)
+
 func main() {
-	readFileUsingGoroutine()
+	chapter_1.ReadFileUsingGoroutine()
 }

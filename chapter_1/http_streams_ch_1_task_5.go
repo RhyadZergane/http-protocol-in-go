@@ -1,4 +1,4 @@
-package main
+package chapter_1
 
 import (
 	"fmt"
@@ -7,8 +7,8 @@ import (
 	"strings"
 )
 
-func readFileUsingGoroutine() {
-	var reader, fileReadErr = os.Open("./messages.txt")
+func ReadFileUsingGoroutine() {
+	var reader, fileReadErr = os.Open("./chapter_1/messages.txt")
 
 	if fileReadErr != nil {
 		fmt.Println("Error:", fileReadErr.Error())
