@@ -1,4 +1,4 @@
-package udpsender
+package chapter_2
 
 import (
 	"bufio"
